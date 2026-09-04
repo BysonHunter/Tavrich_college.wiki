@@ -1,6 +1,6 @@
-[🏠 Главная](Home) · [← К разделу](ПМК-3-курс)
+[🏠 Главная](Home) · [← К разделу](ПМК)
 
-> **Источник:** [ПМК/3 курс/Лекция_3_Основы_программирования_Arduino/Лекция_3_Основы_программирования_Arduino.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino.md)  
+> **Источник:** [ПМК/3 курс/Лекции/Лекция_3_Основы_программирования_Arduino/Лекция_3_Основы_программирования_Arduino.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino.md)  
 > Эта Wiki-страница синхронизирована с основным репозиторием. Изображения загружаются из основного репозитория и не дублируются в Wiki.
 
 ---
@@ -32,7 +32,7 @@ void loop() {
 }
 ```
 
-![Структура программы Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/00_structure_setup_loop.png)
+![Структура программы Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/00_structure_setup_loop.png)
 
 ### Основные элементы синтаксиса
 
@@ -89,7 +89,7 @@ int myVal = 2300;
 <тип> <имя> = <значение>;
 ```
 
-![Типы данных Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/01_data_types.png)
+![Типы данных Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/01_data_types.png)
 
 ### Важное замечание о размерах типов
 
@@ -226,7 +226,7 @@ float b = 5.0 / 2.0; // 2.5
 
 Например, символ `'1'` хранится не как число `1`, а как код ASCII `49`.
 
-![Таблица кодов ASCII](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/02_ascii_codes.png)
+![Таблица кодов ASCII](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/02_ascii_codes.png)
 
 ```cpp
 char c = Serial.read();
@@ -322,11 +322,11 @@ if (temperature > 30 && fanEnabled) {
 
 В исходной лекции рассматривается программа, которая меняет задержку мигания встроенного светодиода в зависимости от команды, принятой с компьютера.
 
-![Код управления частотой мигания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/03_serial_blink_code.png)
+![Код управления частотой мигания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/03_serial_blink_code.png)
 
 Алгоритм этой программы удобно представить так:
 
-![Алгоритм программы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/04_serial_blink_flowchart.png)
+![Алгоритм программы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/04_serial_blink_flowchart.png)
 
 Главная идея:
 
@@ -342,7 +342,7 @@ if (temperature > 30 && fanEnabled) {
 
 Когда одна переменная сравнивается с несколькими фиксированными вариантами, `switch` часто делает программу понятнее длинной цепочки `if ... else if`.
 
-![Оператор switch case](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/05_switch_case.png)
+![Оператор switch case](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/05_switch_case.png)
 
 Общая форма:
 
@@ -402,7 +402,7 @@ unsigned long now = millis();
 
 ### Неблокирующий таймер
 
-![Неблокирующий таймер millis](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/18_millis_overflow.png)
+![Неблокирующий таймер millis](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/18_millis_overflow.png)
 
 Рекомендуемый шаблон:
 
@@ -429,7 +429,7 @@ for (byte i = 0; i < 100; i++) {
 }
 ```
 
-![Цикл for](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/07_for_loop.png)
+![Цикл for](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/07_for_loop.png)
 
 Структура:
 
@@ -447,7 +447,7 @@ while (condition) {
 }
 ```
 
-![Цикл while](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/06_while_loop.png)
+![Цикл while](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/06_while_loop.png)
 
 Если условие изначально ложно, тело не выполнится ни разу.
 
@@ -505,15 +505,15 @@ for (byte i = 0; i < 100; i++) {
 
 ### Шаг 1. Открыть менеджер библиотек
 
-![Менеджер библиотек](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/08_library_manager.png)
+![Менеджер библиотек](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/08_library_manager.png)
 
 ### Шаг 2. При необходимости установить ZIP
 
-![Установка ZIP библиотеки](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/09_library_zip.png)
+![Установка ZIP библиотеки](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/09_library_zip.png)
 
 ### Шаг 3. Подключить библиотеку
 
-![Подключение библиотеки в коде](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/10_library_include.png)
+![Подключение библиотеки в коде](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/10_library_include.png)
 
 В скетче:
 
@@ -556,7 +556,7 @@ void setup() {
 
 ## 15. Прием данных через Serial
 
-![Основные функции приема Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/11_serial_input.png)
+![Основные функции приема Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/11_serial_input.png)
 
 Типичный шаблон:
 
@@ -573,7 +573,7 @@ if (Serial.available() > 0) {
 
 ## 16. Вывод данных через Serial
 
-![Вывод через Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/12_serial_output.png)
+![Вывод через Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/12_serial_output.png)
 
 ```cpp
 Serial.print("Value = ");
@@ -599,7 +599,7 @@ Serial.println(3.14159, 2);  // 3.14
 
 ## 17. Дополнительные функции Serial
 
-![Управление Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/13_serial_control.png)
+![Управление Serial](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/13_serial_control.png)
 
 Особенно важно правильно понимать:
 
@@ -621,7 +621,7 @@ while (Serial.available() > 0) {
 
 ## 18. Работа с цифровыми портами
 
-![Цифровые порты Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/14_digital_io.png)
+![Цифровые порты Arduino](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/14_digital_io.png)
 
 Настройка режима:
 
@@ -655,7 +655,7 @@ int state = digitalRead(pin);
 
 ## 19. Аналоговый вход и ШИМ
 
-![Аналоговый вход и PWM](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/15_analog_pwm.png)
+![Аналоговый вход и PWM](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/15_analog_pwm.png)
 
 ### `analogRead()`
 
@@ -743,7 +743,7 @@ int mySum(int a, int b) {
 }
 ```
 
-![Функции и массивы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/16_functions_arrays.png)
+![Функции и массивы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/16_functions_arrays.png)
 
 Функции позволяют:
 
@@ -844,7 +844,7 @@ RISING
 FALLING
 ```
 
-![Подключение кнопки и обработка прерывания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/17_interrupt_button.png)
+![Подключение кнопки и обработка прерывания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_3_%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Arduino/images/17_interrupt_button.png)
 
 ### Обработчик прерывания — ISR
 

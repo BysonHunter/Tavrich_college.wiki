@@ -1,6 +1,6 @@
-[🏠 Главная](Home) · [← К разделу](ПМК-3-курс)
+[🏠 Главная](Home) · [← К разделу](ПМК)
 
-> **Источник:** [ПМК/3 курс/Лекция_2_ARM_Cortex_M/Лекция_2_ARM_Cortex_M_с_инфографикой.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M_%D1%81_%D0%B8%D0%BD%D1%84%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%BE%D0%B9.md)  
+> **Источник:** [ПМК/3 курс/Лекции/Лекция_2_ARM_Cortex_M/Лекция_2_ARM_Cortex_M_с_инфографикой.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M_%D1%81_%D0%B8%D0%BD%D1%84%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%BE%D0%B9.md)  
 > Эта Wiki-страница синхронизирована с основным репозиторием. Изображения загружаются из основного репозитория и не дублируются в Wiki.
 
 ---
@@ -46,7 +46,7 @@
 
 Таким образом, микроконтроллер можно условно представить как:
 
-![ARM, ядро Cortex-M и производители микроконтроллеров](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_arm_licensing.png)
+![ARM, ядро Cortex-M и производители микроконтроллеров](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_arm_licensing.png)
 
 ### Почему такая модель оказалась успешной
 
@@ -72,7 +72,7 @@ Cortex-M определяет прежде всего **процессорное
 
 В исходной лекции выделены четыре ключевых этапа.
 
-![История развития ARM и Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_arm_history.png)
+![История развития ARM и Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_arm_history.png)
 
 - **1985** — в Acorn Computers создан ранний процессор ARM.
 - **1990** — формируется самостоятельная компания ARM Ltd.
@@ -85,7 +85,7 @@ Cortex-M определяет прежде всего **процессорное
 
 ## 4. Семейство Cortex-M и выбор ядра
 
-![Семейство Cortex-M и области применения](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_cortex_m_family.png)
+![Семейство Cortex-M и области применения](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_cortex_m_family.png)
 
 | Ядро | Основная идея | Типичные задачи |
 |---|---|---|
@@ -174,7 +174,7 @@ Cortex-M определяет прежде всего **процессорное
 
 ### Конвейер
 
-![RISC-архитектура и конвейер Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_risc_pipeline.png)
+![RISC-архитектура и конвейер Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_risc_pipeline.png)
 
 Для Cortex-M3/M4 удобно использовать базовую трехступенчатую модель:
 
@@ -215,7 +215,7 @@ Cortex-M определяет прежде всего **процессорное
 
 ## 8. Внутреннее устройство ядра Cortex-M3/M4
 
-![Внутреннее устройство ядра Cortex-M3/M4](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_core_structure.png)
+![Внутреннее устройство ядра Cortex-M3/M4](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_core_structure.png)
 
 В исходной схеме выделяются основные блоки.
 
@@ -255,7 +255,7 @@ Cortex-M определяет прежде всего **процессорное
 
 **NVIC — Nested Vectored Interrupt Controller**.
 
-![Как NVIC обрабатывает прерывания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_nvic.png)
+![Как NVIC обрабатывает прерывания](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_nvic.png)
 
 NVIC является одним из ключевых преимуществ Cortex-M для систем управления.
 
@@ -297,7 +297,7 @@ while (1) {
 
 **SysTick** — стандартный 24-битный системный таймер Cortex-M.
 
-![Системный таймер SysTick](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_systick.png)
+![Системный таймер SysTick](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_systick.png)
 
 Типичные применения:
 
@@ -366,7 +366,7 @@ Cortex-M использует **32-битное адресное простра�
 2^32 = 4 294 967 296 байт = 4 ГБ
 ```
 
-![Карта памяти Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_memory_map.png)
+![Карта памяти Cortex-M](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/images/diagram_memory_map.png)
 
 Типовая архитектурная карта:
 
