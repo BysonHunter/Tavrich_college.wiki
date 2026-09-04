@@ -1,7 +1,7 @@
-[🏠 Главная](Home) · [← К разделу](МПС-4-курс)
+[🏠 Главная](Home) · [← К разделу](МПС-4-Лекции)
 
 > **Источник:** [МПС/4 курс/Лекции/lecture_01_mps/lecture_01_etapy_proektirovaniya_mps.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/lecture_01_mps/lecture_01_etapy_proektirovaniya_mps.md)  
-> Эта Wiki-страница синхронизирована с основным репозиторием. Изображения загружаются из основного репозитория и не дублируются в Wiki.
+> Страница автоматически синхронизируется с веткой `main`.
 
 ---
 

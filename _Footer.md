@@ -1,4 +1,2 @@
 ---
-**09.02.01 «Компьютерные системы и комплексы»** ·
-[Основной репозиторий](https://github.com/BysonHunter/Tavrich_college) ·
-Wiki формируется из материалов ветки `main`.
+**09.02.01 «Компьютерные системы и комплексы»** · [Основной репозиторий](https://github.com/BysonHunter/Tavrich_college)
