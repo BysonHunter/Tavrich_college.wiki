@@ -32,6 +32,7 @@
   - [4 курс](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81)
     - [Лекции](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8)
       - [Лекция 5 1 AVR CortexM STM32 ESP32 MD](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-5-1-AVR-CortexM-STM32-ESP32-MD)
+      - [Лекция 5 2 ARM Cortex-M MD](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-5-2-ARM-Cortex-M-MD)
 - [РПД](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%A0%D0%9F%D0%94)
 - [ФОС](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/%D0%A4%D0%9E%D0%A1)
 
