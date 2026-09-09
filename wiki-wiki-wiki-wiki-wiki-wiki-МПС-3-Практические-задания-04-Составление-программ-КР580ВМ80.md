@@ -1,0 +1,6 @@
+[🏠 Главная](Home) · [← К разделу](wiki)
+
+> **Источник:** [wiki/wiki-wiki-wiki-wiki-wiki-МПС-3-Практические-задания-04-Составление-программ-КР580ВМ80.md](https://github.com/BysonHunter/Tavrich_college/blob/main/wiki/wiki-wiki-wiki-wiki-wiki-%D0%9C%D0%9F%D0%A1-3-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-04-%D0%A1%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC-%D0%9A%D0%A0580%D0%92%D0%9C80.md)  
+> Автосинхронизация из ветки `main`.
+
+---
