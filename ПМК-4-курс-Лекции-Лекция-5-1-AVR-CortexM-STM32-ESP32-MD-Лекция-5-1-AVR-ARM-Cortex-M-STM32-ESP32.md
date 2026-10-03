@@ -1,7 +1,4 @@
-[🏠 Главная](Home) · [← К разделу](ПМК-4-курс-Лекции-Лекция-5-1-AVR-CortexM-STM32-ESP32-MD)
-
-> **Источник:** [ПМК/4 курс/Лекции/Лекция_5_1_AVR_CortexM_STM32_ESP32_MD/Лекция_5_1_AVR_ARM_Cortex-M_STM32_ESP32.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_5_1_AVR_CortexM_STM32_ESP32_MD/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_5_1_AVR_ARM_Cortex-M_STM32_ESP32.md)  
-> Автосинхронизация из ветки `main`.
+[🏠 Главная](Home) · [Программирование микроконтроллеров](%D0%9F%D0%9C%D0%9A) · [4 курс](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81) · [Лекции](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8) · [Лекция 5 1 AVR CortexM STM32 ESP32 MD](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-5-1-AVR-CortexM-STM32-ESP32-MD)
 
 ---
 
@@ -892,3 +889,9 @@ ESP32 может работать в глубоких режимах сна с �
 ### Иллюстрации
 
 Все схемы и инфографика в этом конспекте сохранены в каталоге `images/` в формате PNG.
+
+---
+
+[Лекция 5.2. Программная модель ARM Cortex-M →](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-5-2-ARM-Cortex-M-MD-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-5-2-%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-ARM-Cortex-M)
+
+[Оригинал материала на GitHub](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_5_1_AVR_CortexM_STM32_ESP32_MD/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_5_1_AVR_ARM_Cortex-M_STM32_ESP32.md)

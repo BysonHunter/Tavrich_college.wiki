@@ -1,7 +1,4 @@
-[🏠 Главная](Home) · [← К разделу](ПМК-3-курс-Лекции-Лекция-2-ARM-Cortex-M)
-
-> **Источник:** [ПМК/3 курс/Лекции/Лекция_2_ARM_Cortex_M/Лекция_2_ARM_Cortex_M_с_инфографикой.md](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M_%D1%81_%D0%B8%D0%BD%D1%84%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%BE%D0%B9.md)  
-> Автосинхронизация из ветки `main`.
+[🏠 Главная](Home) · [Программирование микроконтроллеров](%D0%9F%D0%9C%D0%9A) · [3 курс](%D0%9F%D0%9C%D0%9A-3-%D0%BA%D1%83%D1%80%D1%81) · [Лекции](%D0%9F%D0%9C%D0%9A-3-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8) · [Лекция 2 ARM Cortex M](%D0%9F%D0%9C%D0%9A-3-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-2-ARM-Cortex-M)
 
 ---
 
@@ -828,3 +825,9 @@ Vin = 2.475 В
 **I2C** — двухпроводная адресуемая последовательная шина.  
 **Alternate Function** — выбор альтернативной функции физического вывода.  
 **CMSIS** — стандартный программный интерфейс для Cortex-M.
+
+---
+
+[← Лекция 1. Основы архитектуры микроконтроллеров](%D0%9F%D0%9C%D0%9A-3-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D1%8B-%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%BE%D0%B2) · [Лекция 3. Основы программирования Arduino →](%D0%9F%D0%9C%D0%9A-3-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-3-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-Arduino)
+
+[Оригинал материала на GitHub](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/3%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_ARM_Cortex_M_%D1%81_%D0%B8%D0%BD%D1%84%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%BE%D0%B9.md)
