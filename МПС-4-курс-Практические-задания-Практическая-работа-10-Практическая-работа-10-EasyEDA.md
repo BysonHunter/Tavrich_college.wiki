@@ -196,7 +196,7 @@ $$
 
 Пример рационального размещения и трассировки показан на рисунке 5.
 
-![Пример компоновки печатной платы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/05_pcb_layout.png)
+![Пример компоновки печатной платы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/05_pcb_layout.png)ё
 
 *Рисунок 5 — учебный пример компоновки платы размером 35 × 25 мм.*
 
