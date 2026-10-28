@@ -1,0 +1,75 @@
+[🏠 Главная](Home) · [Программирование микроконтроллеров](%D0%9F%D0%9C%D0%9A) · [4 курс](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81) · [Лекции](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8) · [Лекция 6 ESP32 Обзор и программирование](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+
+# Полные программы лекции № 6
+
+## [01 blink](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-01-blink)
+
+| Материал | Формат |
+| :--- | :---: |
+| [01 blink](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/01_blink/01_blink.ino) | INO |
+
+## [02 pwm](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-02-pwm)
+
+| Материал | Формат |
+| :--- | :---: |
+| [02 pwm](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/02_pwm/02_pwm.ino) | INO |
+
+## [03 i2c scan](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-03-i2c-scan)
+
+| Материал | Формат |
+| :--- | :---: |
+| [03 i2c scan](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/03_i2c_scan/03_i2c_scan.ino) | INO |
+
+## [04 bme680 serial](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-04-bme680-serial)
+
+| Материал | Формат |
+| :--- | :---: |
+| [04 bme680 serial](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/04_bme680_serial/04_bme680_serial.ino) | INO |
+
+## [05 ds18b20](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-05-ds18b20)
+
+| Материал | Формат |
+| :--- | :---: |
+| [05 ds18b20](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/05_ds18b20/05_ds18b20.ino) | INO |
+
+## [06 hcsr04](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-06-hcsr04)
+
+| Материал | Формат |
+| :--- | :---: |
+| [06 hcsr04](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/06_hcsr04/06_hcsr04.ino) | INO |
+
+## [07 bme680 web](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-07-bme680-web)
+
+| Материал | Формат |
+| :--- | :---: |
+| [07 bme680 web](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/07_bme680_web/07_bme680_web.ino) | INO |
+
+## [08 bmp180 oled](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-08-bmp180-oled)
+
+| Материал | Формат |
+| :--- | :---: |
+| [08 bmp180 oled](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/08_bmp180_oled/08_bmp180_oled.ino) | INO |
+
+## [09 ds18b20 web](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-09-ds18b20-web)
+
+| Материал | Формат |
+| :--- | :---: |
+| [09 ds18b20 web](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/09_ds18b20_web/09_ds18b20_web.ino) | INO |
+
+## [10 ds18b20 mqtt](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-10-ds18b20-mqtt)
+
+| Материал | Формат |
+| :--- | :---: |
+| [10 ds18b20 mqtt](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/10_ds18b20_mqtt/10_ds18b20_mqtt.ino) | INO |
+
+## [idf gpio](%D0%9F%D0%9C%D0%9A-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-6-ESP32-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-examples-idf-gpio)
+
+| Материал | Формат |
+| :--- | :---: |
+| [CMakeLists](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/idf_gpio/CMakeLists.txt) | TXT |
+| [CMakeLists](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/idf_gpio/main/CMakeLists.txt) | TXT |
+| [main](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples/idf_gpio/main/main.c) | C |
+
+---
+
+[Открыть папку на GitHub](https://github.com/BysonHunter/Tavrich_college/tree/main/%D0%9F%D0%9C%D0%9A/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_6_ESP32_%D0%9E%D0%B1%D0%B7%D0%BE%D1%80_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/examples)
