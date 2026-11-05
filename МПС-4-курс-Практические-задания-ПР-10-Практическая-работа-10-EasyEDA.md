@@ -1,4 +1,4 @@
-[🏠 Главная](Home) · [Микропроцессорные системы](%D0%9C%D0%9F%D0%A1) · [4 курс](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81) · [Практические задания](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F) · [Практическая работа 10](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-10)
+[🏠 Главная](Home) · [Микропроцессорные системы](%D0%9C%D0%9F%D0%A1) · [4 курс](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81) · [Практические задания](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F) · [ПР 10](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D0%A0-10)
 
 ---
 
@@ -50,7 +50,7 @@
 
 Полный маршрут выполнения работы показан на рисунке 1.
 
-![Маршрут проектирования в EasyEDA](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/01_workflow.png)
+![Маршрут проектирования в EasyEDA](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/images/01_workflow.png)
 
 *Рисунок 1 — основные этапы проектирования устройства в EasyEDA.*
 
@@ -96,7 +96,7 @@ PR10_Фамилия_Группа_Вариант/
 
 Основные области редактора показаны на рисунке 2. Слева находится дерево проекта, в центре — рабочее поле, справа — свойства выделенного объекта. Названия и расположение панелей могут незначительно изменяться при обновлении EasyEDA.
 
-![Основные области интерфейса EasyEDA](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/02_interface.png)
+![Основные области интерфейса EasyEDA](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/images/02_interface.png)
 
 *Рисунок 2 — основные области интерфейса редактора схем.*
 
@@ -132,7 +132,7 @@ PR10_Фамилия_Группа_Вариант/
 
 Проводник должен начинаться и заканчиваться точно в точке вывода. Визуально близко расположенные линии могут оставаться электрически несоединёнными. Правильное и ошибочное соединения показаны на рисунке 3.
 
-![Правильное и ошибочное соединение](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/04_placement_wiring.png)
+![Правильное и ошибочное соединение](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/images/04_placement_wiring.png)
 
 *Рисунок 3 — поиск компонентов и контроль электрического соединения.*
 
@@ -151,7 +151,7 @@ PR10_Фамилия_Группа_Вариант/
 
 Итоговая структура принципиальной схемы показана на рисунке 4. При выполнении проекта используйте стандартные условные графические обозначения библиотеки EasyEDA.
 
-![Принципиальная схема генератора на NE555](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/03_ne555_schematic.png)
+![Принципиальная схема генератора на NE555](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/images/03_ne555_schematic.png)
 
 *Рисунок 4 — принципиальная схема учебного двухканального генератора.*
 
@@ -196,7 +196,7 @@ $$
 
 Пример рационального размещения и трассировки показан на рисунке 5.
 
-![Пример компоновки печатной платы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/images/05_pcb_layout.png)ё
+![Пример компоновки печатной платы](https://raw.githubusercontent.com/BysonHunter/Tavrich_college/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/images/05_pcb_layout.png)ё
 
 *Рисунок 5 — учебный пример компоновки платы размером 35 × 25 мм.*
 
@@ -338,6 +338,6 @@ Gerber-файлы в данной вводной работе формируют
 
 ---
 
-[← Практическая работа № 9](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-9-%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F) · [Практическая работа № 11 →](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-11)
+[← Практическая работа № 9](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D0%A0-9-%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F) · [Практическая работа № 11 →](%D0%9C%D0%9F%D0%A1-4-%D0%BA%D1%83%D1%80%D1%81-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%9F%D0%A0-11-%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-11)
 
-[Оригинал материала на GitHub](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10_EasyEDA.md)
+[Оригинал материала на GitHub](https://github.com/BysonHunter/Tavrich_college/blob/main/%D0%9C%D0%9F%D0%A1/4%20%D0%BA%D1%83%D1%80%D1%81/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/%D0%9F%D0%A0_10/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10_EasyEDA.md)
